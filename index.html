@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Web Edukasi</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+    }
+    .tab-menu {
+      display: flex;
+      background: #a84040;
+    }
+    .tab-menu button {
+      flex: 1;
+      padding: 15px;
+      border: none;
+      background: #333;
+      color: white;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .tab-menu button:hover,
+    .tab-menu button.active {
+      background: #555;
+    }
+    .tab-content {
+      display: none;
+      padding: 20px;
+      background: white;
+    }
+    .tab-content.active {
+      display: block;
+    }
+    .header {
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Self-Educational books</h1>
+    <h3>UAS PJJ INFORMATIKA NIM:240401010131</h3>
+  </div>
+
+  <div class="tab-menu">
+    <button onclick="openTab('self')" class="active">SELF IMPROVEMENT</button>
+    <button onclick="openTab('politics')">POLITICS</button>
+    <button onclick="openTab('conspiracy')">CONSPIRACY</button>
+    <button onclick="openTab('art')">ART AND DESIGN</button>
+    <button onclick="openTab('startup')">STARTUP</button>
+  </div>
+
+  <div id="self" class="tab-content active">
+    <h2>How To Win Friends and Influence people</h2>
+    <p>Buku "How to Win Friends and Influence People" karya Dale Carnegie adalah salah satu buku klasik dalam pengembangan diri dan keterampilan sosial. Berikut adalah poin-poin penting yang bisa kamu jadikan pegangan dari buku ini:</p>
+    
+                <ol>
+                <li><b>Mengkritik, menyalahkan, atau mengeluh</b>
+                  <br>→ Kritik membuat orang defensif dan menumbuhkan kebencian.</li>
+                <div style="height: 10px;"></div>
+                <li><b>Berikan apresiasi yang jujur dan tulus</b>
+                  <br>→ Orang haus akan pengakuan. Puji mereka dengan tulus.</li>
+                <div style="height: 10px;"></div>
+                <li><b>Bangkitkan keinginan dalam diri orang lain.</b>
+                  <br>→ Bicaralah tentang apa yang orang lain inginkan, bukan hanya tentang kamu.</li>
+            </ol>
+            <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CTA Button Hitam</title>
+  <style>
+    .cta-button {
+      padding: 12px 24px;
+      background-color: #000000;
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .cta-button:hover {
+      background-color: #333333; /* warna saat hover */
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="window.location.href='https://contoh-link.com';" class="cta-button">
+    Kunjungi Sekarang
+  </button>
+
+</body>
+</html>
+
+  </div>
+
+  <div id="politics" class="tab-content">
+    <h2>Politics</h2>
+    <p>Membahas isu-isu politik nasional dan global secara netral dan mendalam.</p>
+  </div>
+
+  <div id="conspiracy" class="tab-content">
+    <h2>Conspiracy</h2>
+    <p>Diskusi tentang teori konspirasi populer dengan pendekatan edukatif dan kritis.</p>
+  </div>
+
+  <div id="art" class="tab-content">
+    <h2>Art and Design</h2>
+    <p>Topik seputar seni, desain grafis, dan ekspresi kreatif di era digital.</p>
+  </div>
+
+  <div id="startup" class="tab-content">
+    <h2>Startup</h2>
+    <p>Tips membangun startup dari nol, mulai dari ide hingga strategi pemasaran.</p>
+  </div>
+
+  <script>
+    function openTab(tabId) {
+      const contents = document.querySelectorAll('.tab-content');
+      const buttons = document.querySelectorAll('.tab-menu button');
+
+      contents.forEach(content => content.classList.remove('active'));
+      buttons.forEach(button => button.classList.remove('active'));
+
+      document.getElementById(tabId).classList.add('active');
+      event.target.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
